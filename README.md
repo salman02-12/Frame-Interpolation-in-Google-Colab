@@ -2,12 +2,12 @@
 
 This repository provides a streamlined, automated Google Colab notebook for AI video frame interpolation using **FILM** and **RIFE (v4.25 & v4.26)** models. Powered by a ComfyUI backend, it lets you boost video frame rates up to **16x** for smoother playback or create buttery-smooth slow-motion videos while preserving your original audio—completely free on a Google Colab T4 GPU.
 
-**🎥 Watch the Tutorial:** [How to Use](https://www.youtube.com/watch?v=soon)
+**🎥 Watch the Tutorial:** [How to Use](https://www.youtube.com/watch?v=eMvU_WR--zY)
 
 **🚀 Run in Colab:** [Open Google Colab Notebook](https://colab.research.google.com/drive/1dvLO9cv3tnL-gWRSWOVEhZj9FqLe7PTx?usp=sharing)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/salman02-12/Frame-Interpolation-in-Google-Colab/blob/main/Frame_Interpolation_CoinNoin.ipynb)
-[![Get Pro](https://img.shields.io/badge/Get%20Pro-PayPal-blue?logo=paypal)](https://www.paypal.com/ncp/payment/soon)
+[![Get Pro](https://img.shields.io/badge/Get%20Pro-PayPal-blue?logo=paypal)](https://www.paypal.com/ncp/payment/7FE3SV8NM8LFW)
 
 ---
 <img src="./thumbnail.png" width="100%" />
